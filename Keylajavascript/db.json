@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin@empresa.com",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Carlos Administrador"
+    },
+    {
+      "id": "2",
+      "username": "user1@empresa.com",
+      "password": "user123",
+      "role": "user",
+      "name": "Juan Pérez"
+    },
+    {
+      "id": "3",
+      "username": "user2@empresa.com",
+      "password": "user123",
+      "role": "user",
+      "name": "María López"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "s1",
+      "name": "Oficina Privada A",
+      "type": "Oficinas privadas",
+      "capacity": 4,
+      "status": "Disponible"
+    },
+    {
+      "id": "s2",
+      "name": "Sala de Juntas Premium",
+      "type": "Salas de reuniones",
+      "capacity": 12,
+      "status": "Disponible"
+    },
+    {
+      "id": "s3",
+      "name": "Coworking Abierto",
+      "type": "Espacios de coworking",
+      "capacity": 20,
+      "status": "Disponible"
+    },
+    {
+      "id": "s4",
+      "name": "Auditorio Principal",
+      "type": "Auditorios",
+      "capacity": 50,
+      "status": "Disponible"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "r1",
+      "userId": "2",
+      "userName": "Juan Pérez",
+      "spaceId": "s2",
+      "spaceName": "Sala de Juntas Premium",
+      "date": "2026-06-15",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "reason": "Presentación de resultados Q2",
+      "status": "Cancelada"
+    },
+    {
+      "userId": "1",
+      "userName": "Carlos Administrador",
+      "spaceId": "s1",
+      "spaceName": "Oficina Privada A",
+      "date": "2222-06-03",
+      "startTime": "04:45",
+      "endTime": "05:23",
+      "reason": "wkndcbmbx edbjwe",
+      "status": "Pendiente",
+      "id": "WslevcwSfoM"
+    },
+    {
+      "userId": "1",
+      "userName": "Carlos Administrador",
+      "spaceId": "s2",
+      "spaceName": "Sala de Juntas Premium",
+      "date": "2008-08-28",
+      "startTime": "04:00",
+      "endTime": "06:23",
+      "reason": "Por favor funciona te lo ruego\n",
+      "status": "Rechazada",
+      "id": "DZqkUmkSTCY"
+    },
+    {
+      "userId": "1",
+      "userName": "Carlos Administrador",
+      "spaceId": "s4",
+      "spaceName": "Auditorio Principal",
+      "date": "2026-12-23",
+      "startTime": "10:00",
+      "endTime": "23:00",
+      "reason": "porque no saleeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "status": "Pendiente",
+      "id": "t95uAMhcU8Q"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
